@@ -2,7 +2,7 @@
 
 TERMINAL \>\_
 
-Manual for Ableton Move (Schwung module), version 0.118.179 (4 December 2026)
+Manual for Ableton Move (Schwung module), version 0.118.180 (4 December 2026)
 
 ![EFOS Terminal on the Move: pads, knobs and buttons](device.png)
 
@@ -318,6 +318,8 @@ Presets from before v83 load with their old DENS as random grains and their old 
 GRAIN costs more CPU than the other effects. If you place one while the CPU load is 60 % or more, the screen shows CPU HIGH: 78%; it is placed anyway. Whenever the CPU load reaches 85 % (for example many UNISON voices), the screen shows CPU HIGH 87%, at most once every 10 seconds.
 
 ## 7 PERF
+
+**OUT meter:** on the PERFORM pages the header shows the output level, −36 to 0 dBFS, with a slow fall. The block at the right end lights for 1.5 s when the output reached the soft ceiling. **Gain staging:** the 8 tracks are summed with 12 dB of headroom through an analog-style summing amp (clean at normal levels, a soft, slightly asymmetric rounding only when many loud tracks pile up). The output stays clean up to −3 dBFS; above that a soft knee keeps every peak under −0.3 dBFS. COMP AUTO make-up aims the peaks at −1 dBFS at the output.
 
 ### PERFORM
 

@@ -2,7 +2,7 @@
 
 TERMINAL \>\_
 
-Manual for Ableton Move (Schwung module), version 0.118.180 (4 December 2026)
+Manual for Ableton Move (Schwung module), version 0.118.181 (5 December 2026)
 
 ![EFOS Terminal on the Move: pads, knobs and buttons](device.png)
 
@@ -191,7 +191,7 @@ Page 1 (ENGINE) holds the shape of the sound and the knobs you play most, in the
 | THUMP | ALGO, four knobs of the kick model, CLICK, C.DEC, C.TONE |
 | SNARE | ALGO, knob 2 of the ALGO (909: BAL, XXX: INDEX, 000: TYPE.B), B.DEC, R.TUNE, R.DEC, X.MOD (XXX and 000), DRIVE, R.MIX. On 808: ALGO, NOISE (how much white noise, the 808's SNAPPY), N.DEC (how long the noise sounds, 20 ms to 1 s), B.DEC, R.TUNE, R.DEC, DRIVE, R.MIX. The 808 noise is white noise through a high-pass, as on the TR-808; COLOR on WIRES makes it darker or brighter; NOISE changes only the noise, the body stays. Extra page WIRES: W.TYPE, COLOR, W.RESO, W.DEC, SNAP, W.MIX (knob 8); on 808, W.DEC and W.MIX are on ENGINE 2 as N.DEC and NOISE. The SNARE track starts as the pure 808, at start-up and after INIT. |
 | FM-PERC | RATIO, INDEX, FOLD, DRIVE, NOISE, N.TYPE |
-| SAMPLE | Four pages, one per group. ENGINE (filter and envelope): FILTER, VAR.S, ATTACK, HOLD, DECAY, CURVE, VAR.D, LEVEL. HOLD = how long the sound stays at full level before DECAY fades it: OFF, then up to 8 s, fully right = ALL (the whole slice). So HOLD 6 s with a short DECAY plays 6 s at full level and then a short tail. PITCH/TIME: PITCH (the same knob as on PITCH), TUNE.S, ENV.P, STRETCH, DIR. SOURCE: ALGO (SHIFT: IN.GN), START, LENGTH, SLICES, SLC.I, VAR.I, GAIN on 8. REC/LO-FI: TIME.M, SYNC, MON.L, BITS, RATE. SHIFT on these pages = the knob on all SAMPLE tracks, except SHIFT + ALGO = IN.GN. |
+| SAMPLE | Four pages, one per group. ENGINE (filter and envelope): FILTER, VAR.S, ATTACK, HOLD, DECAY, CURVE, VAR.D, LEVEL. HOLD = how long the sound stays at full level before DECAY fades it: OFF, then up to 8 s, fully right = ALL (the whole slice). So HOLD 6 s with a short DECAY plays 6 s at full level and then a short tail. PITCH/TIME: PITCH (the same knob as on PITCH), TUNE.S, ENV.P, STRETCH, FIT, DIR. FIT ON: one hit plays the slice (or the part) over exactly the track length in steps, whatever its own length; it follows the tempo, LENGTH and CLOCK, from 25 to 1600 % (STRETCH then shows FIT). Put a hit on step 1, HOLD on ALL and DECAY open to hear it to the end. SOURCE: ALGO (SHIFT: IN.GN), START, LENGTH, SLICES, SLC.I, VAR.I, GAIN on 8. REC/LO-FI: TIME.M, SYNC, MON.L, BITS, RATE. SHIFT on these pages = the knob on all SAMPLE tracks, except SHIFT + ALGO = IN.GN. |
 | HANDS | CLAPS, GAP, ROOM |
 | SOPHIE | ALGO, COLOR, METAL, FDBK (SHIFT: MODE), M.DEC, CRUSH, DRIVE, F.TYPE |
 | ACID | WAVE, F.ENV, F.AMT, NOISE, N.TYPE, –, SLIDE (SHIFT: SLD.T), ACCENT (SHIFT: ACC.A); SLIDE and ACCENT are the same knobs as on PITCH 2 |
@@ -381,7 +381,7 @@ Hold SHIFT: a list of actions fills the screen: LOAD, PATTERNS ONLY, SOUNDS ONLY
 
 To save **over** an existing preset: hold SHIFT, turn the jog to OVERWRITE and press the jog twice. The whole screen then says SAVED with the preset's number and name for a moment (also after OVERWRITE? YES).
 
-**INIT** in the action list starts a fresh INIT patch (as SHIFT + DEL) and saves it at once under a random name in an empty slot: the slot you are on when it is empty, otherwise the next empty one. It never saves over a preset. That slot becomes the active preset, so after your changes OVERWRITE saves them there. The screen shows NEW PRESET 05 and its name for a moment; with no empty slot left it says so and does nothing.
+**INIT** in the action list does the same as SHIFT + DEL: a fresh INIT patch, and the cursor and the active block go to the first empty slot (----). Nothing is saved yet. Make something, open PRESETS and press the jog on that empty slot: it is saved there under a random name. With no empty slot left it says so and does nothing.
 
 ### Load
 

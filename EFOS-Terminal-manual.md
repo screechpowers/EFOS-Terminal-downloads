@@ -2,7 +2,7 @@
 
 TERMINAL \>\_
 
-Manual for Ableton Move (Schwung module), version 0.118.181 (5 December 2026)
+Manual for Ableton Move (Schwung module), version 0.118.182 (5 December 2026)
 
 ![EFOS Terminal on the Move: pads, knobs and buttons](device.png)
 
@@ -428,14 +428,15 @@ MENU \> SCREENSAVER sets the type (INTRO, STARS, BOOT) and the wait (OFF, 1, 5 o
 
 MENU \> MIDI \> CLOCK OUT (OFF by default) sends MIDI clock to the USB-A port: START when EFOS plays, 24 clocks per quarter on EFOS's tempo, STOP when it stops. No clock goes out while EFOS itself follows an incoming clock. CLOCK SENT shows how many clocks the Move took (OK) and refused (X). The INPUT, OUTPUT and channel rows are for the web app; MIDI notes in and out are not on the Move yet. Following an incoming MIDI clock: see chapter 9.
 
-MENU \> MIDI \> CONTROLLER is for a MIDI controller on the USB-A port, such as a Faderfox EC4 or E16:
+MENU \> MIDI \> CONTROLLER is for a MIDI controller on the USB-A port, such as a Faderfox EC4, UC4 or E16, or an ATOV Faderpunk:
 
-- **DEVICE**: AUTO (default), EC4, E16 or OTHER. With AUTO, EC4 or E16, CC 1-16 on channel 1 are read as relative knobs (the E16 layout): CC 1-8 turn knobs 1-8 of the page you are on, CC 9-16 the same knobs with SHIFT. Note 16 on channel 1 is SHIFT. OTHER reads every CC as an absolute knob (0-127), for LEARN only.
+- **DEVICE**: AUTO (default), EC4, E16, UC4, FADERPUNK or OTHER. With AUTO, EC4 or E16, CC 1-16 on channel 1 are read as relative knobs (the E16 layout): CC 1-8 turn knobs 1-8 of the page you are on, CC 9-16 the same knobs with SHIFT. Note 16 on channel 1 is SHIFT. UC4, FADERPUNK and OTHER read every CC as an absolute knob (0-127), for LEARN only.
 - **E16**: plug it in and it works. With DEVICE on AUTO or E16, EFOS sends the E16 the message that puts it in this layout (ENTER REMOTE MODE) every 2 seconds until it answers; the E16 row then shows CONNECTED.
 - **EC4**: set it up once in Schwung (Global Settings \> Surfaces \> EC4 Setup), which writes the same layout into the EC4. After that it works with DEVICE on AUTO or EC4.
 - **FOLLOW** (ON by default): the controller's 16 knobs follow the page on the screen, as above. OFF: only learned knobs do something.
 - **LEARN**: ON, then touch a knob on the Move (with SHIFT if you want its SHIFT function) and turn a knob on the controller: that controller knob now always sets that knob, on that page, from any page. The screen shows LEARNED: CC 20 \> LEVEL. Turn LEARN OFF when you are done.
 - **LEARNED**: the list of learned knobs. DEL + jog press removes one; CLEAR ALL removes them all (press twice).
+- **MAPPINGS**: saved mappings. A mapping holds the DEVICE, FOLLOW and all learned knobs. NEW starts a mapping from the DEVICE you have chosen (without learned knobs) and names it after the device with a number: FADERPUNK 1, FADERPUNK 2. The mapping you are working in saves itself on every change (DEVICE, FOLLOW, LEARN, removing). Jog press loads a mapping, which also sets its DEVICE. SHIFT + jog press renames it (the same list and TYPE as the PRESETS rename). DEL + jog press, twice, deletes it. The active mapping is marked ACTIVE.
 
 Keep Schwung's own setting for the surfaces on CC ONLY, otherwise Schwung takes CC 1-16 for itself and EFOS does not see them.
 

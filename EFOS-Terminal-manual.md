@@ -2,7 +2,7 @@
 
 TERMINAL \>\_
 
-Manual for Ableton Move (Schwung module), version 0.118.189 (6 December 2026)
+Manual for Ableton Move (Schwung module), version 0.118.190 (6 December 2026)
 
 ![EFOS Terminal on the Move: pads, knobs and buttons](device.png)
 
@@ -324,7 +324,7 @@ GRAIN costs more CPU than the other effects. If you place one while the CPU load
 
 ## 7 PERF
 
-**OUT meter:** on the PERFORM pages the header shows the output level, −36 to 0 dBFS, with a slow fall. The block at the right end lights for 1.5 s when the output reached the soft ceiling. **Gain staging:** the 8 tracks are summed with 12 dB of headroom through an analog-style summing amp (clean at normal levels, a soft, slightly asymmetric rounding only when many loud tracks pile up). The output stays clean up to −3 dBFS; above that a soft knee keeps every peak under −0.3 dBFS. COMP AUTO make-up aims the peaks at −1 dBFS at the output.
+**OUT meter:** on the PERFORM pages the header shows the output level, −36 to 0 dBFS, with a slow fall. The block at the right end lights for 1.5 s when the output reached the soft ceiling. **Clip warning per track:** when the selected track's peak (after LEVEL and its effects, before the master) reaches −3 dBFS, the bar under its LEVEL number blinks fast while the track sounds. Turn LEVEL or the compressor down until it stops. **Gain staging:** the 8 tracks are summed with 12 dB of headroom through an analog-style summing amp (clean at normal levels, a soft, slightly asymmetric rounding only when many loud tracks pile up). The output stays clean up to −3 dBFS; above that a soft knee keeps every peak under −0.3 dBFS. COMP AUTO make-up aims the peaks at −1 dBFS at the output.
 
 ### PERFORM
 

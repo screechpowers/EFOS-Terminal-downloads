@@ -2,7 +2,7 @@
 
 TERMINAL \>\_
 
-Manual for Ableton Move (Schwung module), version 0.118.195 (6 December 2026)
+Manual for Ableton Move (Schwung module), version 0.118.196 (6 December 2026)
 
 ![EFOS Terminal on the Move: pads, knobs and buttons](device.png)
 
@@ -431,7 +431,7 @@ MENU \> SCREENSAVER sets the type (INTRO, STARS, BOOT) and the wait (OFF, 1, 5 o
 
 ### MIDI
 
-MENU \> MIDI \> CLOCK IN: AUTO (default) follows an incoming MIDI clock only when Move itself follows one, EXT always follows the clock that comes in, INT never (EFOS's own TEMPO leads). MENU \> MIDI \> MIDI IN opens a monitor of what comes in on the USB-A port: the last 8 messages (channel, notes, CC, bend and so on, with a count when the same one repeats), START and STOP, and at the top right whether a clock comes in. If a controller does nothing, look here to see whether anything arrives at all.
+MENU \> MIDI \> CLOCK IN: AUTO (default) follows an incoming MIDI clock only when Move itself follows one, EXT always follows the clock that comes in, INT never (EFOS's own TEMPO leads). MENU \> MIDI \> MIDI IN opens a monitor of what comes in on the USB-A port: the last 8 messages (channel, notes, CC, bend and so on, with a count when the same one repeats) under two first lines: UI CALLS n with the raw bytes of the last message (also a message EFOS does not understand), and DSP S0 S1 S2 S3 with how many messages the Move passed on to EFOS by source and C = clocks; messages that arrive that way start with S and the source number. If a controller shows nothing at all, nothing reaches EFOS, START and STOP, and at the top right whether a clock comes in. If a controller does nothing, look here to see whether anything arrives at all.
 
 MENU \> MIDI \> CLOCK OUT (OFF by default) sends MIDI clock to the USB-A port: START when EFOS plays, 24 clocks per quarter on EFOS's tempo, STOP when it stops. No clock goes out while EFOS itself follows an incoming clock. CLOCK SENT shows how many clocks the Move took (OK) and refused (X). The INPUT, OUTPUT and channel rows are for the web app; MIDI notes in and out are not on the Move yet. Following an incoming MIDI clock: see chapter 9.
 

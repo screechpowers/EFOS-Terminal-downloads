@@ -2,9 +2,9 @@
 
 The newest version of EFOS Terminal, a Schwung module for the Ableton Move, and its manual.
 
-Version: **0.118.194** (2026-12-06)
+Version: **0.118.195** (2026-12-06)
 
-- Firmware: [efos-module-0.118.194.tar.gz](https://github.com/screechpowers/EFOS-Terminal-downloads/raw/main/efos-module-0.118.194.tar.gz)
+- Firmware: [efos-module-0.118.195.tar.gz](https://github.com/screechpowers/EFOS-Terminal-downloads/raw/main/efos-module-0.118.195.tar.gz)
 - Manual (Markdown, plain text, easiest for AI tools): [EFOS-Terminal-manual.md](https://raw.githubusercontent.com/screechpowers/EFOS-Terminal-downloads/main/EFOS-Terminal-manual.md)
 - Manual (PDF): [EFOS-Terminal-manual.pdf](https://github.com/screechpowers/EFOS-Terminal-downloads/raw/main/EFOS-Terminal-manual.pdf)
 

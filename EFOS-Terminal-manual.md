@@ -2,7 +2,7 @@
 
 TERMINAL \>\_
 
-Manual for Ableton Move (Schwung module), version 0.118.194 (6 December 2026)
+Manual for Ableton Move (Schwung module), version 0.118.195 (6 December 2026)
 
 ![EFOS Terminal on the Move: pads, knobs and buttons](device.png)
 
@@ -114,7 +114,7 @@ Pads, row 2 (SHIFT = all tracks; every press shows what it did on the screen). C
 | 5 FILL | Hold: the steps with the trig condition FILL play, the steps with NOT FILL rest (see TRIG CONDITIONS). SHIFT + hold = all tracks. |
 | 7 TURING+, 8 TURING− | A hit with a new note on the next step, or a rest there, like the write switch of a Turing machine (hold = on every step while held). |
 
-Row 3 (purple) shapes a held repeat: pads 1–4 RISE, the repeat swells in from silence over 1/4, 1/2, 1 or 2 bars; pads 5–8 SWEEP, after the RISE the stutter's LFO DEST (for example VOLUME or LP CLOSE) moves from 0 to full over 1/2, 1, 2 or 4 bars and stays there until you let go. One of each can be on; the lit pad again = off. On the stutters of PROB, RISE and SWEEP work too, within each stutter: RISE over 1/8, 1/4, 3/8 or 1/2 of it, then SWEEP over 1/4, 1/2, 3/4 or all of the rest. While you hold a REPEAT pad, a row 3 pad starts the RISE and SWEEP again with its time. Row 4 (blue): REPEAT 1/32, 1/16, 1/8, 3/16, 1/4, 1/2, 1 bar or REVERSE of the selected track, while you hold the pad; it starts on the 16th. Pads 1–7 are a note repeat: the engine of the track is struck again at that rate (its own pattern waits while you hold), so every repeat is a fresh hit and effect tails ring on; RISE is the velocity of the strikes, SWEEP and the LFO move their DEST on the track (not PITCH DOWN / UP), RAMP, BREAK (skip) and VAR.C change the strikes. Pad 8 REVERSE plays the audio of the last step backwards. SHIFT = all tracks (the master repeat, which repeats the audio of the whole mix). While you hold a repeat pad, tap row 1 pads to add or drop tracks; with M on (or MUTE held) row 1 mutes and unmutes tracks instead, as always. Step buttons set or clear steps.
+Row 3 (purple) shapes a held repeat with the stutter's LFO DEST (for example VOLUME or LP CLOSE): pads 1–4 SWEEP UP, the DEST moves from 0 to full over 1/8, 1/4, 1 or 2 bars; pads 5–8 SWEEP DOWN, from full back to 0 over 1/2, 1, 2 or 4 bars. One of each can be on; when both are on, the UP comes first and the DOWN follows; SWEEP UP alone stays open until you let go, SWEEP DOWN alone starts open. The lit pad again = off. On the stutters of PROB both work too, within each stutter: UP over 1/8, 1/4, 3/8 or 1/2 of it, then DOWN over 1/4, 1/2, 3/4 or all of the rest. While you hold a REPEAT pad, a row 3 pad starts the sweep again with its time. Row 4 (blue): REPEAT 1/32, 1/16, 1/8, 3/16, 1/4, 1/2, 1 bar or REVERSE of the selected track, while you hold the pad; it starts on the 16th. Pads 1–7 are a note repeat: the engine of the track is struck again at that rate (its own pattern waits while you hold), so every repeat is a fresh hit and effect tails ring on; RISE is the velocity of the strikes, SWEEP and the LFO move their DEST on the track (not PITCH DOWN / UP), RAMP, BREAK (skip) and VAR.C change the strikes. Pad 8 REVERSE plays the audio of the last step backwards. SHIFT = all tracks (the master repeat, which repeats the audio of the whole mix). While you hold a repeat pad, tap row 1 pads to add or drop tracks; with M on (or MUTE held) row 1 mutes and unmutes tracks instead, as always. Step buttons set or clear steps.
 
 ### OTOMAT
 
@@ -431,12 +431,14 @@ MENU \> SCREENSAVER sets the type (INTRO, STARS, BOOT) and the wait (OFF, 1, 5 o
 
 ### MIDI
 
+MENU \> MIDI \> CLOCK IN: AUTO (default) follows an incoming MIDI clock only when Move itself follows one, EXT always follows the clock that comes in, INT never (EFOS's own TEMPO leads). MENU \> MIDI \> MIDI IN opens a monitor of what comes in on the USB-A port: the last 8 messages (channel, notes, CC, bend and so on, with a count when the same one repeats), START and STOP, and at the top right whether a clock comes in. If a controller does nothing, look here to see whether anything arrives at all.
+
 MENU \> MIDI \> CLOCK OUT (OFF by default) sends MIDI clock to the USB-A port: START when EFOS plays, 24 clocks per quarter on EFOS's tempo, STOP when it stops. No clock goes out while EFOS itself follows an incoming clock. CLOCK SENT shows how many clocks the Move took (OK) and refused (X). The INPUT, OUTPUT and channel rows are for the web app; MIDI notes in and out are not on the Move yet. Following an incoming MIDI clock: see chapter 9.
 
 MENU \> MIDI \> CONTROLLER is for a MIDI controller on the USB-A port, such as a Faderfox EC4, UC4 or E16, or an ATOV Faderpunk:
 
 - **DEVICE**: AUTO (default), EC4, E16, UC4, FADERPUNK or OTHER. With AUTO, EC4 or E16, CC 1-16 on channel 1 are read as relative knobs (the E16 layout): CC 1-8 turn knobs 1-8 of the page you are on, CC 9-16 the same knobs with SHIFT. Note 16 on channel 1 is SHIFT. UC4, FADERPUNK and OTHER read every CC as an absolute knob (0-127), for LEARN only.
-- **E16**: plug it in and it works. With DEVICE on AUTO or E16, EFOS sends the E16 the message that puts it in this layout (ENTER REMOTE MODE) every 2 seconds until it answers; the E16 row then shows CONNECTED.
+- **E16**: plug it in and it works. With DEVICE on AUTO or E16, EFOS sends the E16 the message that puts it in this layout (ENTER REMOTE MODE) every 2 seconds until it answers; a toast then shows E16 CONNECTED.
 - **EC4**: set it up once in Schwung (Global Settings \> Surfaces \> EC4 Setup), which writes the same layout into the EC4. After that it works with DEVICE on AUTO or EC4.
 - **FOLLOW** (ON by default): the controller's 16 knobs follow the page on the screen, as above. OFF: only learned knobs do something.
 - **LEARN**: ON, then touch a knob on the Move (with SHIFT if you want its SHIFT function) and turn a knob on the controller: that controller knob now always sets that knob, on that page, from any page. The screen shows LEARNED: CC 20 \> LEVEL. Turn LEARN OFF when you are done.

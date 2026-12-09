@@ -2,7 +2,7 @@
 
 TERMINAL \>\_
 
-Manual for Ableton Move (Schwung module), version 0.118.204 (9 December 2026)
+Manual for Ableton Move (Schwung module), version 0.118.205 (9 December 2026)
 
 ![EFOS Terminal on the Move: pads, knobs and buttons](device.png)
 

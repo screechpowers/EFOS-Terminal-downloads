@@ -2,7 +2,7 @@
 
 TERMINAL \>\_
 
-Manual for Ableton Move (Schwung module), version 0.118.199 (9 December 2026)
+Manual for Ableton Move (Schwung module), version 0.118.200 (9 December 2026)
 
 ![EFOS Terminal on the Move: pads, knobs and buttons](device.png)
 
@@ -48,6 +48,8 @@ Four keys on the left, each with its own pages. Page 1 of every key is the page 
 | PERF | PERFORM, PERFORM 2, SEND A, SEND B, COMP, ALL ENGINE, ALL TRIGGERS | Playing live over everything: breaks, chaos, filter, swing, sends, master compressor, mutate, default; one parameter across all tracks. |
 
 **Names:** a knob name gives the part it belongs to first, then what it does: F.ATK = the attack of the filter envelope, C.DEC = the decay of the click, STUT.P = the stutter PROB. Where the header already names the part, the name is a whole word (SIDECHAIN: AMOUNT, TIME, SOURCE). Families keep their name: VAR.T = variation of the triggers, LFO1.S = speed of LFO1. VAR is a little change every loop; RND (on the pads) is something new at once. Touch a knob to read its full name.
+
+**Scales (SCALE, MAIN.S):** 40 scales in four groups: BASIC (CHROM, FREE), CONVENTIONAL (MAJOR, MINOR, DORIAN, PHRYG, LYDIAN, MIXO, LOCRI, PMAJ, PMIN, BLUES, WHOLE, OCTA, HMIN, MMIN, HIRA, IWATO, INSEN, KUMOI), DISSONANT (NEAP, DHARM, PERS, HUNG, HIJAZ, TODI, ENIGM, PROM) and MICROTONAL (17EDO, 19EDO, 24EDO, 31EDO, BP, PELOG, SLEND, RAST, BAYAT, HARM, ALPHA, GAMMA). With 40 choices the knob does not speed up and each scale holds for 3 clicks; touch the knob to see the group and the full name. Older presets may land on another scale, the list was reordered.
 
 **Option knobs:** a knob with fewer than 15 options does not speed up, and each option holds for a few clicks so you do not shoot past it: 8 clicks with 2 or 3 options, 6 with 4, 5 with 5, down to 3 with 8 or more. This counts for every knob with few options, also the ENGINE knobs (VOICE and CHORUS on J60, N.TYPE, ALGO) and OCTAVE, HARM, MODE and LIST.N on PITCH. RANGE on PITCH does not speed up either: one value per 2 clicks, so 1 is easy to find. A knob that picks an option (ALGO, MODE, HARM, VOICE, SCALE, CLOCK, LIST.T, LOOP.N, ROLL.L, CHORUS and the like) shows a short line on what the picked option does at the bottom of the screen while you touch it, for example A: NOTES RUN ON EVERY STEP. **Lists** longer than the screen (MENU, PRESETS, ENGINE, the file lists) have a scrollbar on the right: the block shows where you are and how long the list is.
 

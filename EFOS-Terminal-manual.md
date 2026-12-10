@@ -2,7 +2,7 @@
 
 TERMINAL \>\_
 
-Manual for Ableton Move (Schwung module), version 0.118.211 (10 December 2026)
+Manual for Ableton Move (Schwung module), version 0.118.212 (10 December 2026)
 
 ![EFOS Terminal on the Move: pads, knobs and buttons](device.png)
 
@@ -439,7 +439,7 @@ When the Move follows an external MIDI clock (Move's MIDI sync setting), EFOS fo
 
 ### Storage
 
-Settings, presets and the last state are files in /data/UserData/schwung/efos/ on the Move; sample recordings in /data/UserData/schwung/efos/recordings/. They survive module updates. The last state is written every 10 seconds and shortly after every preset SAVE.
+**Presets** are files you can see: /data/UserData/UserLibrary/EFOS/Presets/, one file per preset (01 NAME.json, the number is the slot). What a save replaces and what a delete removes is first copied to Presets/Backup/ (.bak, the last version of each). To back up or share presets, copy the folder; to put one back, copy the file into the folder and restart EFOS. Presets from an earlier version (the single file efs-presets-v1.json in the folder below) are moved to the new folder at the first start; that old file stays where it is. Settings and the last state are files in /data/UserData/schwung/efos/ on the Move; sample recordings in /data/UserData/schwung/efos/recordings/. They survive module updates. The last state is written every 10 seconds and shortly after every preset SAVE.
 
 ### Not on the Move yet
 

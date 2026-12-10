@@ -2,7 +2,7 @@
 
 TERMINAL \>\_
 
-Manual for Ableton Move (Schwung module), version 0.118.213 (10 December 2026)
+Manual for Ableton Move (Schwung module), version 0.118.214 (10 December 2026)
 
 ![EFOS Terminal on the Move: pads, knobs and buttons](device.png)
 
@@ -43,7 +43,7 @@ Four keys on the left, each with its own pages. Page 1 of every key is the page 
 
 | Key | Pages (+ / −) | For |
 | TRIGGERS | TRIGGERS, TRIGGERS 2, STUTTER, STUT.LFO | When a track plays: algorithm, rotate, density, probability, variation, length; clock, listen to another track, repeat; stutter and repeat. |
-| PITCH | PITCH, PITCH 2 | What it plays: pitch, range, follow and harmony, glide, melody variation; scale, root, detune, Turing. |
+| PITCH | PITCH, PITCH 2, PITCH 3 | What it plays: pitch, range, follow and harmony, glide, melody variation; scale, root, detune, Turing; the arp (PITCH 3). |
 | ENGINE | ENGINE, ENGINE 2, MOD, FX SLOTS, SIDECHAIN, CHANNEL | How it sounds: its algorithm and nature (ENGINE), the shape of the sound (ENGINE 2), modulation, the two effect slots and the channel strip of the track. |
 | PERF | PERFORM, PERFORM 2, SEND A, SEND B, COMP, ALL ENGINE, ALL TRIGGERS | Playing live over everything: breaks, chaos, filter, swing, sends, master compressor, mutate, default; one parameter across all tracks. |
 
@@ -169,6 +169,19 @@ Pads, row 2 (SHIFT = all tracks): 1 RND.M a new melody, 2 RND.P a new pitch (wit
 | TURING | Like the Turing Machine module: at 0 (LOCK) the melody repeats exactly. Turned up, every note that has just played may turn into a new random note in the range and scale; fully up, every round is new. Back to 0 locks what you hear. SHIFT + TURING = LINK: one machine with the TRIGGERS Turing, so a step that changes also gets a new note. |
 | ACCENT, SLIDE | ACID: how many steps get an accent or a slide, at random. SHIFT + ACCENT = ACC.A, how hard an accent hits (100 % = the 303); SHIFT + SLIDE = SLD.T, how long a slide glides (10 to 500 ms, 60 ms = the 303). On other engines these knobs show ----. |
 | MODE, OCTAVE | Knobs 7 and 8: the same MODE and OCTAVE as SHIFT + LIST.N and SHIFT + knob 1 on PITCH, here on their own knob. MODE: A = the notes run on the clock, every step; B = the next note on every pattern hit, also one that DENS, PROB or MUTE takes away (you only hear the notes of the hits that sound; a track that follows keeps moving). OCTAVE: −2 to +2. SHIFT = all tracks. |
+
+### PITCH 3: ARP
+
+An arpeggiator for every engine (SHIFT + knob = all tracks). The 101, MS-20, POLYSIX and SID have an ARP of their own on their engine pages; on those PITCH 3 shows ----. Every hit of the track starts the arp: instead of one note it plays the notes one after the other, until the end of the step (HOLD: until the next hit). The arp is a part of the sound of the track and works with every ALGO, also with the pitch lane, RANGE and the P-locks.
+
+| 1 ARP | OFF, UP, DOWN, UP/DN, RND or ORDER (the notes in the order of the list; with SRC = LANE the order of the pitch lane, the other modes sort it). |
+| 2 RATE | 1/4, 1/8, 1/16, 1/32, 1/64 of a beat, or the triplets 1/8T, 1/16T and 1/32T. |
+| 3 OCT | 1 to 4 octaves: the notes again, an octave higher each time. |
+| 4 GATE | The length of each arp note, 10 % to FULL (far right: the note rings on until its own decay). A shorter gate cuts the note. |
+| 5 VAR.A | Variation: now and then an arp note is a rest or another note of the list. 0 = OFF. |
+| 6 SWING | Every second arp note comes late. 0 = OFF. |
+| 7 HOLD | OFF: the arp plays for one step of the track. ON: it keeps running until the next hit. |
+| 8 SRC | CHORD: the notes of the chord around the pitch of the hit (the HARM chord of the pitch lane; without a chord a plain triad 0, +4, +7) or, with RANGE on, the scale notes on every second degree. LANE: the notes of the pitch lane, from the step of the hit onward (up to 8). |
 
 ## 6 ENGINE
 

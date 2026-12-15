@@ -2,7 +2,7 @@
 
 TERMINAL \>\_
 
-Manual for Ableton Move (Schwung module), version 0.118.224 (15 December 2026)
+Manual for Ableton Move (Schwung module), version 0.118.225 (15 December 2026)
 
 ![EFOS Terminal on the Move: pads, knobs and buttons](device.png)
 
@@ -35,7 +35,7 @@ EFOS Terminal takes over the whole Move. Below are the Move's buttons and what t
 | Record | REC: motion recording, see chapter 2. |
 | Sample | Records the microphone (or line-in) into one general buffer, whatever track or engine is selected: it always records whole bars (44 kHz, 16 bit), so the take loops in time. While the pattern plays, a press waits for the next bar (WAIT FOR THE BAR) and then records 4 bars (fewer at slow tempos, as a take holds at most 16 s); press again while recording and it stops at the end of the bar it is in (so 1, 2 or 3 bars); press again while it waits = cancel. With the pattern stopped it starts at once. The screen says RECORDING NOW and shows the wave as it comes in; the button is red while recording and white again when the take is done (TAKE READY). To play it, set a SAMPLE track to ALGO BUFFER: the track loads the take at once, and every new take of the Sample button replaces it by itself. The take stays in the general buffer until the next one, also after INIT; it is not kept when EFOS restarts (a take loaded into a track is, with the track). |
 
-EFOS saves its state on the Move every 10 seconds and when you quit. When you open EFOS again it comes back as you left it; press PLAY to continue.
+Help and speech: MENU on the Move shows the module's help pages (help.json), and when the Move's screen reader is on, EFOS speaks the page you open, the name of a touched knob and every message on the bottom line. EFOS saves its state on the Move every 10 seconds and when you quit. When you open EFOS again it comes back as you left it; press PLAY to continue.
 
 ## 2 Keys and pages
 

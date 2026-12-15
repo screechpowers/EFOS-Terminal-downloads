@@ -2,7 +2,7 @@
 
 TERMINAL \>\_
 
-Manual for Ableton Move (Schwung module), version 0.118.220 (15 December 2026)
+Manual for Ableton Move (Schwung module), version 0.118.221 (15 December 2026)
 
 ![EFOS Terminal on the Move: pads, knobs and buttons](device.png)
 
@@ -61,6 +61,7 @@ The header shows the selected track, its engine and its length, and on the right
 
 Press REC so it lights, and press PLAY. Turning a knob now records its value on the steps that pass while you turn; on playback the knob follows the recording on those steps, and steps without a recorded value play the knob where it is. Every knob that shapes the sound can be recorded, also under SHIFT: ENGINE (also the newer knobs such as the SAMPLE knobs, SIDECHAIN and CHANNEL), MOD, the FX slots, the send amounts, PROB and PAN on a track; the send knobs, PERFORM, the compressor and STUTTER for all tracks. Knobs that build the pattern (ALGO, ROTATE, LENGTH, CLOCK, DENS, the VAR knobs, L.TRIG, RPT.T, pitch MODE) and the send TYPE are not recorded.
 
+| | |
 | Track recordings | Run on the steps of that track (up to 64), up to 16 knobs per track. |
 | Global recordings | Sends, PERFORM and compressor run on the master clock (STUTTER knobs are per track and record on the track): the master length, or 4 bars when it is off. Up to 16 knobs. |
 | Indicator | A knob with a recording shows a small dot at the top right of its name on the screen, and the light under the knob on the Move blinks. The light burns steadily when an LFO or random modulation moves that knob; with both, it blinks. |
@@ -88,6 +89,7 @@ Pad row 1 works the same on every page. The selected track's pad is white. Press
 
 TRIGGERS has two pages of knobs (press TRIGGERS again for the next page). SHIFT + any knob on them = the same on all tracks.
 
+| | |
 | ALGO | How the rhythm is made: EUCL (Euclidean: the hits spread as evenly as they can), TURING (a Turing machine: the rhythm changes by itself, see knob 2), ALG.G (algorithm grooves, a library of 16 grooves: FOUR, BACK, OFF, 8THS, 16THS, TRESIL, CLAVE, RUMBA, BOSSA, CINQ, DEMBOW, BREAK, 2STEP, SHUFFL, GALLOP, AFRO) ROLL (an even base rhythm like EUCL, with now and then a run of 16ths in a row on top: handy for a quick double kick or a burst of bass notes) OTOMAT (the track plays on the wall hits of the shared OTOMAT field, see OTOMAT below; its own pattern is not used) or one of five more, which work for every length up to 128 steps: INTERV (the gaps between the hits follow a series: 3-3-2, Fibonacci, primes, 5-4-3-2, 2-3-5, 4-3-3-2, now and then one step off; DENS scales the gaps), DOUBLE (a base rhythm where a hit is now and then followed by a second one, then a rest), HEMIOL (two layers of evenly spaced hits against each other, 3:4, 5:4, 3:2, 5:3, 2:3 or 4:5; DENS = how many of the hits play, layer A first), PHRASE (the rhythm as a classical phrase of 4, 6 or 8 bars of 16 steps: motif A, A' (a little changed), B (the contrast, on the off-beats), A'' (back, with a fill at the end); DENS = how full the motif is) and MARKOV (every step is a hit with a chance that depends on the gap since the last hit: short gap unlikely, longer more and more likely). Pressing the active algorithm again makes a new pattern. Going back to an earlier algorithm brings its pattern back. |
 | Knob 2 | Follows ALGO. With TURING it is TURING: 0 = locked; turned up, every step that has just played may become a new hit or rest, at the density; fully up, every round is new. Back to 0 locks what you hear. LINK (PITCH 2) makes this and the melody TURING one machine. With ALG.G it is GROOVE: picks the groove. With ROLL it is ROLL.L: how many 16ths in a row (2–16). With INTERV it is SERIES, with DOUBLE DBL.P (how often a hit is doubled: 25, 50, 75, 100 %), with HEMIOL RATIO, with PHRASE BARS (4, 6 or 8) and with MARKOV CHAIN (SOFT, MID, HARD, STRICT: how strongly the gap decides). With EUCL it is empty (----). With OTOMAT knobs 2–4 are CELL, COL and ROW (see OTOMAT below). |
 | DENS | Density: how many hits. With ALG.G the middle plays the groove as written; to the left only the heaviest hits stay, to the right ghost notes come in. With ROLL, DENS sets the hits of the even base rhythm; SHIFT + DENS = ROLL.D, how often a run comes (0 = no runs, otherwise at least one), for this track only. |
@@ -101,6 +103,7 @@ TRIGGERS has two pages of knobs (press TRIGGERS again for the next page). SHIFT 
 
 Knob 1 CLOCK, knob 2 LIST.M, knob 3 LIST.T (on knob 3 like LIST.N on PITCH), knob 4 LOOP.N.
 
+| | |
 | CLOCK | Clock divider /8 /4 /3 /2 1 X2 X3 X4, locked to the master clock: after a change, also one made by MOD, the next step waits for the beat grid of the new clock. |
 | LIST.M | Listen mode for LIST.T: POST (default) = the track only follows the source's hits that pass the source's DENS and PROB, also while the source is muted; its stutters and repeats are not passed on. PRE = every pattern step of the source, before its PROB. The listening track's own LIST PROB (SHIFT + PROB) still decides on top. SHIFT = all tracks. |
 | LIST.T | Listen triggers: also play on the hits of another track (OFF, T1–T8): for example a bass that hears the kick plays on the kick's hits as well as on its own. SHIFT = every track hears the same track as the selected one; that track itself goes OFF. |
@@ -124,6 +127,7 @@ A generative sequencer after Otomata by Batuhan Bozkurt (2011), built from its r
 
 Set ALGO (TRIGGERS, knob 1) to OTOMAT on every track that should listen to the field; the other tracks keep their own pattern. A track on OTOMAT does not play its own steps: the step buttons show where the field played it this loop. The first time, the field starts with 5 cells, and a track that turns OTOMAT while no cell plays it gets a cell of its own (moving up in its column). On TRIGGERS page 1 knobs 2–4 then follow the ALGO, as knob 2 does for the others; knobs 5–8 stay. While you touch knob 2, 3 or 4 the lower half of the screen shows the field: each cell is a dot with a tick on the side it moves to, the square you edit is a filled square.
 
+| | |
 | CELL | Knob 2: the cell on the square you edit: ---- (none), UP, RIGHT, DOWN, LEFT. UNDO takes it back. |
 | RND.F | SHIFT + knob 2: a new random field with this many cells (0 = empty, up to 16); the value shows how many cells there are now. |
 | COL | Knob 3: the column of the square you edit (T1–T8). |
@@ -135,6 +139,7 @@ PLAY from the start puts the field back where it was when you last changed it, s
 
 The pads are the same as on TRIGGERS. There are no stutter pads: you stutter with the knobs of this page and PROB. A stutter or repeat starts on the next 16th and catches a hit you just missed. The knobs belong to the selected track; SHIFT + turn sets that knob for all tracks and for the master repeat.
 
+| | |
 | PROB | The chance that a hit of the track starts a stutter of that hit, 2, 4 or 8 16ths long: with LENGTH 1/16 and RAMP, BREAK and VAR.C off you hear the hit retriggered on every 16th. At 100 % every hit that falls outside a running stutter starts one. A muted track does not stutter. |
 | LENGTH | The length of one repeat, 1/128 to 1 bar. |
 | RAMP | The stutter speeds up in steps: 0 = off, then 1, 2 or 3 steps, each halving the repeat (1/16, 1/32, 1/64), spread evenly over the stutter and always on the grid. Never faster than 1/64. Works on held stutters (over one bar) and the ones PROB starts. |
@@ -152,6 +157,7 @@ Destinations for the LFO: LP OPEN, LP CLOSE, HP OPEN, BP SWEEP, PITCH DOWN, PITC
 
 ### PITCH: what a track plays
 
+| | |
 | PITCH | With RANGE OFF the pitch of the sound, free. With RANGE on the octave, C1 to C7 with C4 in the middle, so the melody always stays in the scale. SHIFT + PITCH = OCTAVE −2..+2, also with RANGE OFF. On SAMPLE: −24 to +24 semitones, one click per semitone; 0, ±3, ±5, ±7, ±12 and ±24 hold for 3 clicks, so they are easy to find (also TUNE.A and TUNE.B on WT DRUM). |
 | RANGE | The scale switch per track. OFF (left) = free, atonal pitch: for percussion. Exception: while the MAIN key (PERFORM 2) is on, a synth track (TEX, ACID, J60, SHARK, HIVE, NEBULA) with RANGE OFF snaps its pitch to the nearest note of the key; drums and noise engines stay free. Turned up = the track follows SCALE and ROOT (PITCH 2) within this range; FULL at the right. With RANGE on, VAR.P and modulation on PITCH also land only on notes of the scale. |
 | LIST.N, HARM | LIST.N (listen notes): OFF or another track. This track then plays the note that track plays at that moment, harmonised in the scale. HARM: UNI, 3RD, 4TH, 5TH, 6TH, OCT, −3RD, −5TH, −OCT, or ANSWER (the note the other track played one step before, a third up). While LIST.N is on, RANGE sets how far the notes may go from the root: OFF at the left (the very note of the followed track, HARM does nothing), then ±1 to ±12 semitones, FULL at the right (no limit). SHIFT + LIST.N = MODE: A, the lane runs on the clock; B, it moves on each pattern hit, also one that DENS, PROB or MUTE takes away (so a track that follows it keeps moving). On J60, with or without LIST.N, HARM picks the chord of every note (with LIST.N its root is the followed note): UNI = one note, 3RD = triad, 4TH = sus4, 5TH = root, fifth and octave, 6TH = root, third and sixth, OCT = root and octave, −3RD / −5TH = the triad with that note an octave down, −OCT = root, third and the octave below, ANSWER = root, third and seventh; all in the scale. VOICE then only spreads the notes (TRIAD close, SPREAD, DEEP). |
@@ -164,6 +170,7 @@ Pads, row 2 (SHIFT = all tracks): 1 RND.M a new melody, 2 RND.P a new pitch (wit
 
 ### PITCH 2
 
+| | |
 | SCALE, ROOT | The scale and key of this track (SHIFT = all tracks). They count only while the MAIN key (PERFORM 2, MAIN.S) is OFF; otherwise the knobs show MAIN and every track with RANGE on plays in the MAIN key. Tracks with RANGE OFF stay free. |
 | TUNE | A slow, wandering detune of this track, up to about ±60 cents: an old synth that never quite stays in tune. 0 = off. |
 | TURING | Like the Turing Machine module: at 0 (LOCK) the melody repeats exactly. Turned up, every note that has just played may turn into a new random note in the range and scale; fully up, every round is new. Back to 0 locks what you hear. SHIFT + TURING = LINK: one machine with the TRIGGERS Turing, so a step that changes also gets a new note. |
@@ -174,6 +181,7 @@ Pads, row 2 (SHIFT = all tracks): 1 RND.M a new melody, 2 RND.P a new pitch (wit
 
 An arpeggiator for every engine (SHIFT + knob = all tracks). The 101, MS-20, POLYSIX and SID have an ARP of their own on their engine pages; on those PITCH 3 shows ----. Every hit of the track starts the arp: instead of one note it plays the notes one after the other, until the end of the step (HOLD: until the next hit). The arp is a part of the sound of the track and works with every ALGO, also with the pitch lane, RANGE and the P-locks.
 
+| | |
 | 1 ARP | OFF, UP, DOWN, UP/DN, RND or ORDER (the notes in the order of the list; with SRC = LANE the order of the pitch lane, the other modes sort it). |
 | 2 RATE | 1/4, 1/8, 1/16, 1/32, 1/64 of a beat, or the triplets 1/8T, 1/16T and 1/32T. |
 | 3 OCT | 1 to 4 octaves: the notes again, an octave higher each time. |
@@ -224,6 +232,10 @@ Page 1 (ENGINE) holds the algorithm and the nature of the sound: knob 1 is ALGO 
 
 Pads: row 2 pad 1 RND.S (a new sound, the engine stays; PITCH, ATTACK, DECAY, CURVE, LEVEL, PAN, PROB and the pattern stay where you set them, as with every random or mutated sound); row 4 the sends: pads 1–4 SEND A at 5, 10, 20 or 35 %, pads 5–8 SEND B; pads 4 and 8 have their own colour and their own value: hold one and turn the jog to set it (0–100 %, the screen shows it; SHIFT = all tracks), it is kept per track and in the preset, and the pad changes colour when it is not the default 35 %; pad 1 or 5 again while lit = off. SHIFT = all tracks. Row 3 only shows pads of the engine of the track: the same order on every ALGO of a SAMPLE track: pad 1 = REC (red; LOAD, green, on ALGO FILE), pad 2 = OVERDUB (orange; not on FILE), pad 3 = PLAY (green: the whole sample once from the start, through the track, bright while it plays; again = stop; SHIFT = all SAMPLE tracks), pad 4 = the source's own pad: RND.R on RADIO (purple, a new station). Pad 8 = MONITOR (blue, as bright as MON.L): press = the monitor off at once, again = back on at the value it had (SHIFT = all SAMPLE tracks). On a WAVETABLE or WT DRUM track, row 3 pads 1 and 2 are LOAD.A and LOAD.B (green): the file list opens in the folder of that layer's table (else Wavetables), with folders and subfolders; jog = pick, PRESS JOG = open a folder or play that table in the layer, \< = up a folder (at the top it closes). The list stays open so you can try the next table; \* marks the one that plays. The pad again closes it. The pads are the same on ENGINE and ENGINE 2. Modulation is set on MOD 1–3 (see below).
 
+### SHAPE (drum engines)
+
+FM-PERC, SNARE, HANDS, THUMP and SOPHIE have an extra page after ENGINE 2 (and after WIRES on a SNARE): SHAPE. Knob 1 FILTER (THUMP and SOPHIE: the track filter; the other drums keep FILTER on ENGINE 2 and show ---- here), 2 RESO (the resonance of the track filter, left = as before), 3 EQ.L, 4 EQ.M, 5 EQ.F (the middle frequency), 6 EQ.H, 7 SAT (the saturation of the channel strip; SHIFT + SAT = TYPE.S) and 8 MONO (left = stereo, right = the sides of GRAIN, SPRING and NEBULA collapse to the middle). EQ.L to SAT are the same values as on the CHANNEL page.
+
 ### Engines (MENU → ENGINE)
 
 The list has six groups, each under its own heading: DRUMS (THUMP, SNARE, FM-PERC, SOPHIE, HANDS, WT DRUM), BASS (ACID, SHARK, SID, 101, MS-20), SYNTH (J60, HIVE, WAVETABLE, POLYSIX) and TEXTURE (TEX, DUST, MATTER, NOISE), FX (TANK, NEBULA) and SAMPLE (last). The header shows the group of the engine you are on; the jog skips the headings. The list scrolls; turn the jog to hear each engine at once. SHIFT = all tracks.
@@ -234,6 +246,7 @@ The list has six groups, each under its own heading: DRUMS (THUMP, SNARE, FM-PER
 
 Every modulation source has its own knobs, and on these pages the label starts with the source: S = speed, W = wave, A = amount, D = destination. Each source moves one destination. A **\*** after a destination on a D knob means that another source of this track has the same destination; the bottom line then adds ALSO and the names of those sources (for example ALSO LFO2,ENV).
 
+| | |
 | MOD 1 | LFO1.S, LFO1.W, LFO1.A, LFO1.D, then the same for LFO2. SHIFT + A = LFO1.O / LFO2.O, the OFFSET: in the middle (0) the LFO swings up and down around the knob it moves, as before; to the right the swing moves up until, fully right, it only goes above the knob; to the left it moves down until it only goes below. The size of the swing stays AMOUNT, so with AMOUNT 0 the offset does nothing. S is on the clock: PAT, 8BAR, 4BAR, 2BAR, 1/1 down to 1/256. SHIFT + S = free in hertz, 0.05 to 100 Hz. The last turn decides: turned without SHIFT the LFO is on the clock, turned with SHIFT it is free; the screen shows 1/16 or 3.2 HZ. W picks the wave: SINE, TRI, SAW UP, SAW DN, SQUARE, S&H, RANDOM. SHIFT + W = LFO1.P / LFO2.P: the wave starts later in its cycle, 0 to 315 degrees in steps of 45, so two LFOs on the same speed do not peak together (180 turns SINE, TRI and SQUARE upside down). |
 | MOD 2 | Knobs 1–4: LFO3.S, LFO3.W, LFO3.A, LFO3.D; knobs 5–8: LFO4.S, LFO4.W, LFO4.A, LFO4.D. A third and a fourth LFO per track that work exactly like LFO 1 and 2 (SHIFT + S = free in Hz, SHIFT + W = PHASE, SHIFT + A = OFFSET). |
 | MOD 3 | Knobs 1–4: ENV.AT, ENV.DC (attack and decay, 0 to 4 s), ENV.A, ENV.D: an envelope that starts on every hit of the track, rises to full over ENV.AT and falls back to 0 over ENV.DC. Knobs 5–8: E2.AT, E2.DC, ENV2.A, ENV2.D, a second envelope exactly like the first, with its own destination. |
@@ -253,6 +266,7 @@ The top row of knobs (1–4) = slot 1, the bottom row (5–8) = slot 2. The head
 
 The 16 pads of rows 2 and 3 on FX SLOTS, and the same pads on MOD 1, MOD 2, MOD 3, MOD 4, P-LOCK and SIDECHAIN, are 16 places for effects, each pad its own: row 2 feeds slot 1, row 3 slot 2. Press a pad = that effect on, press it again = off. **Hold a pad for 1 second**: the screen shows ROW r PAD n and the jog picks which effect from the library sits on that pad, one effect per click (SHIFT + jog jumps to the next group), skipping effects already on another pad of the same row (each effect once per row), stopping at the first and the last (the effect you pick is heard at once); let go and the pad keeps it. The library is in groups, and the screen shows the group of the effect: FILTER (FILTER, RESO, TANK), DISTORTION (DRIVE, CRUSH, MAXIM, DENSE, TUBE, SPIRAL, FOLD, TAPE, HUGE), DYNAMICS (PRESS, OTT), MODULATION (PHASER, FLANGE, ENSMBL, RING, VOCODR, A.TUNE), DELAY (DELAY, TP.DLY), REVERB (SPRING), GRANULAR (GRAIN, NEBULA), STEREO (WIDE). Knob 2 jumps to the first effect of the next or previous group. A pad that holds an effect you picked from the library (not the pad's own default) is green: dim when off, bright when on. The choice of the 16 is saved with the preset; INIT and a new preset start with row 2 DRIVE, FILTER, CRUSH, RING, RESO, DELAY, GRAIN, SPRING and row 3 MAXIM, TUBE, FOLD, TAPE, PHASER, FLANGE, WIDE, TANK.
 
+| | |
 | VOCODR | VOCODER: the track's own sound (for example a recorded voice on SAMPLE) shapes a carrier through 16 bands from 100 Hz to 8 kHz. CARR = the carrier: NOISE (whispering), SAW, PULSE, TRI or SINE (an oscillator on the track's own notes, so on its melody in the scale; it reads the pitch lane on every step, also without hits, and follows LIST.N; SAW works best, SINE and TRI have few harmonics and sound thin), TUNE (a saw on the pitch of the sound itself, snapped to the scale: a robot that sings what you sing), T1 to T8 (another track's sound, taken as the SIDECHAIN takes it). FORMNT moves the carrier's bands 0.5x to 2x (small or big voice; SHIFT + FORMNT = OCT, the oscillator's octave from -2 to +1), TIME = how fast the bands follow (2 to 300 ms), MIX. The hiss above about 5 kHz of the track goes through as it is, so S and T stay clear. |
 | A.TUNE | AUTOTUNE: finds the pitch of the sound (80 to 1200 Hz) and pulls it to the nearest note of the track's scale (the main scale when MAIN is on; scales that are not 12 notes per octave use their nearest semitones). SPEED (HARD = at once, the robotic effect; to the right up to 300 ms, more natural), AMOUNT (how much of the way to the note), TRANSP (-12 to +12 semitones), MIX. Works best on one voice or one instrument at a time; with a chord or noise it leaves the sound as it is. |
 | MAXIM | A maximizer: Airwindows ADClip8. BOOST, CEIL, MODE (the eight ADClip modes), MIX. |
@@ -279,6 +293,7 @@ The Airwindows effects by Chris Johnson (MIT) are ported unchanged. MENU \> VERS
 
 ENGINE 7/8: another track ducks this one.
 
+| | |
 | AMOUNT | How deep the duck goes, 0 = off. |
 | TIME | How long each duck lasts, against the source. Middle = FOLLOW: the duck follows the source's level (down at once, back in about 150 ms). To the left (−) it lets go earlier than the source: after each hit of the source it dies away in 1 s down to 1/64 s, so a long kick can give a short pump. To the right (+) it holds on longer: back in 150 ms up to 1.5 s. SHIFT + TIME = FILTER: a filter on what the sidechain hears (not on the sound): to the left low-pass (only the kick's low end ducks), to the right high-pass, the middle = off. |
 | SOURCE | The track that ducks this one: OFF, T1–T8 (T1 by default). |
@@ -289,6 +304,7 @@ The duck works after the slots and the channel strip, so slot tails duck too; se
 
 ENGINE 8/8: a channel strip at the end of every track, the same for every engine, before the track's LEVEL and pan.
 
+| | |
 | EQ.L, EQ.M, EQ.H | Low shelf (120 Hz), mid bell, high shelf (8 kHz): −12 to +12 dB, 0 in the middle. |
 | EQ.F | The frequency of the mid bell, 100 Hz to 8 kHz. |
 | MONO.B | BASS MONO: how much of the low end goes to the middle (pan and stereo width alike). SHIFT + MONO.B = MONO.F: below which frequency, 60 to 300 Hz. |
@@ -301,6 +317,7 @@ Knob 5 is free. SHIFT + a knob sets all tracks (EQ.L, EQ.M, EQ.F, EQ.H, COMP); M
 
 The granular mode of Mutable Instruments Clouds, ported from its open-source code (MIT): up to 40 grains from the last 1.3 seconds of the track, the module's diffuser and its reverb, with 16-bit grains and the reverb's 12-bit memory as on the module. The grains spread over the stereo field; that width joins the track after its pan.
 
+| | |
 | SIZE | Grain length, about 30 ms to 0.5 s. SHIFT + SIZE = POSITION: how far back the grains read, from just now to the oldest sound. |
 | DENS | Left of the middle: grains at an even rate (EVN), more towards the left end. The middle: no new grains (NONE). Right of the middle: grains at random moments (RND), more towards the right end. SHIFT + DENS = TEXTURE (TEX): the grain shape, from hard edges through a triangle to a smooth bell; the last quarter adds the diffuser, which smears the grains together. |
 | PITCH | Left half: −12 to +12 semitones, 0 in the middle of that half. Right half: every grain gets its own random pitch, from 0 up to ±12 semitones at the right end. SHIFT + PITCH = REVERB: the Clouds reverb on the grains. |
@@ -316,6 +333,7 @@ GRAIN costs more CPU than the other effects. If you place one while the CPU load
 
 ### PERFORM
 
+| | |
 | Knobs | DENS (break / fill, middle = off), PROB (the master probability for every hit of every track, 100 % = all play), CHAOS (per hit: the velocity varies, now and then a roll in the grid, 2 hits as 32nds or 4 hits as 64ths starting on the hit, or a short glitch; pitch drifts only a few cents, like an old synth; it works on all tracks like the other PERFORM knobs: hold one track pad in row 1 and turn = only that track), FILTER (low \< off \> high), DELAY, WASH (opens send A a little on every track and pushes its tail: a quick wash over everything; send B, the delay by default, is left alone, it has its own DELAY knob), COMP (push the master compressor), MAKEUP (the master make-up gain that goes with COMP, for all tracks: far left = AUTO, as loud as without the compressor, then 0 to +12 dB; the same knob as MAKEUP on the COMP page). The track volume is LEVEL on ENGINE page 1, knob 8. While audio runs the header shows the CPU load. |
 | Pads | Row 2 = MUTATE SOUND, one pad per track (pad 3 = T3): the sound of that track changes a little (never its pitch), so a few presses give a clearly different sound. SHIFT + pad = only a new pattern for that track, the sound stays. The pad lights, the track is selected and the step row shows its pattern for two seconds. Row 3 = MUTATE per part: SOUND, TRIGGERS, PITCH, LENGTH, FX, PROB, CHAOS. Row 4 = BACK in the same order, each pad the opposite of the pad above it: **with a preset loaded** (the preset with the number on the PRESETS list) the part goes back to the **last saved version of that preset**; **without a loaded preset** it goes to default: SOUND (the default kit, see INIT), TRIGGERS (calm), PITCH (tracks 5–8 RANGE 8, the others off), LENGTH 16, FX (off), PROB (100 %), CHAOS (off). Pad 8 = ALL: with a preset loaded the whole preset (all tracks, tempo stays) goes back to its last saved version, without one everything goes back to default. Rows 3 and 4: without SHIFT the selected track, SHIFT = all tracks. One exception: SHIFT + pad 8 of row 4 = ALL RANDOM: every track, everything new at once: triggers (with a random ALGO), melody, sound, effects, PROB, CHAOS and the length (4, 8, 16, 32 or 64), and here also ATTACK, DECAY, CURVE, LEVEL, PAN and PITCH, which random leaves alone everywhere else. The engines stay. UNDO takes it back. After a press the bottom line shows the new value of the selected track, for example T1 LENGTH 32, T1 PROB 65% or T1 FX DRIVE + RING; with SHIFT it starts with ALL:. UNDO takes any of these back. REPEAT is on TRIGGERS row 4. |
 | Steps | The sequencer of the selected track, as on every page: steps and track length work here too. |
@@ -323,11 +341,13 @@ GRAIN costs more CPU than the other effects. If you place one while the CPU load
 
 ### PERFORM 2
 
+| | |
 | SWING | Knob 1: every second 16th comes later, for all tracks. OFF (50 %, straight) to 75 %. |
 | MAIN.S, MAIN.R | Knobs 5 and 6: the MAIN key. It overrules the SCALE and ROOT of every track with RANGE above 0. MAIN.S fully left = OFF: each track plays its own SCALE and ROOT (PITCH 2). While MAIN is on, synth tracks with RANGE OFF snap to the nearest note of the key too. |
 
 ### SEND A and SEND B
 
+| | |
 | T1 SND, T1 PRE | The only two knobs of this track (the label shows its number): how much of it goes to the send, and PRE = before the track level (level 0 then leaves only the wet sound). |
 | TYPE, 4 knobs, RETURN | Shared by all tracks (the header says SEND A PLATE: ALL); changing them changes the send for every track: ROOM (SIZE, DAMP, TONE, WIDTH: a room, after Freeverb; SIZE at the top = FREEZE), HALL (SIZE, DECAY, TONE, MOD: a big wide hall, a port of Airwindows Galactic; MOD detunes it), PLATE (the plate reverb of earlier versions), SPRING (see below), SHIMMER (SIZE, DECAY, SHIMMER, TONE: the plate with an octave up fed back into it, through the pitch shifter of Clouds; SHIMMER = how much), CLOUDSEED (SIZE, DECAY, MOD, TONE: a lush, long reverb, a port of the Schwung CloudSeed module; TONE cuts the highs, it comes 3 ms later than the other send), DELAY, TAPE (SHIFT + FDBK = FILTER on the repeats: low-pass left, high-pass right, open in the middle; each repeat gets darker or thinner), BBD, PHASER, FLANGE, CHORUS, LOOP (a driven feedback loop, like a wild tape echo), GRAIN (SIZE, DENS, PITCH, TEX; Clouds with a little reverb, wide stereo, one cloud for every track that sends to it; WASH on PERF raises its FEEDBACK when it sits in send A), SPRING (SIZE, INTENS, TONE, DRIVE: a tank of 3 springs of different length, driven harder for more boing; SIZE = the length of the springs (20 to 200 ms); TONE = left dark, right bright; INTENS = INTENSITY: the decay up to 85 %, above that the tank feeds back and fully open it runs away, held by saturation, like TAPE; WASH raises it in send A). |
 | TONE (PLATE) | Works only on what goes into the reverb: left = low-pass down to 300 Hz, middle = OPEN, right = high-pass up to 3 kHz. You hear it only in the reverb. |
@@ -354,6 +374,7 @@ A preset is a snapshot of everything you hear: all eight tracks (sounds, pattern
 
 ### Reading the screen
 
+| | |
 | Top left | PRESETS. |
 | Top right | What the jog does: LOAD, or SAVE on an empty slot. While the PRESET LOOPER runs: LOOP 2/3. |
 | List | The slots. The highlighted one is the slot you are on; ---- = empty. The **number in an inverted block** = the active preset: the one you last loaded (also PATTERNS ONLY or SOUNDS ONLY), last saved, or the one the PRESET LOOPER plays; it stays after switching off or an update. \* after its name = you changed something since it was loaded or saved (the tempo does not count). After INIT (SHIFT + DEL) the active block and the cursor go to the first empty slot. Press the jog on the active preset again: OVERWRITE? with NO / YES (the jog picks, a press confirms, \< cancels); YES saves what you hear now over it, for quick small changes. "\>" on the right = the slot the PRESET LOOPER plays. |
@@ -385,6 +406,7 @@ Changed your mind? UNDO brings back what you had.
 
 ### Load only a part
 
+| | |
 | LOAD | The whole preset. This is what you want almost always. |
 | PATTERNS ONLY | Only rhythms and melodies (and the mutes); your current sounds stay. |
 | SOUNDS ONLY | Only sounds and effects; your current patterns stay. |
@@ -393,6 +415,7 @@ Changed your mind? UNDO brings back what you had.
 
 Plays the saved presets one after another, each for a set number of bars, changing on the bar. Empty slots are skipped. Open it with LOOP, or hold SHIFT in PRESETS and pick PRESET LOOPER.
 
+| | |
 | Knob 1 FROM | The first slot. |
 | Knob 2 TO | The last slot; fully left = ALL (every saved preset). FROM may be above TO. |
 | Knob 3 BARS | How long each preset plays: 1, 2, 4, 8 or 16 bars. |
@@ -443,6 +466,7 @@ EFOS Terminal is a module for **Schwung**, the module host for Ableton Move. Wit
 
 ### Open, park, quit
 
+| | |
 | Open | From Schwung's overtake modules: EFOS Terminal. Opening plays the INTRO once; any press or turn skips it. |
 | \< (no menu open) | Parks EFOS: you are back on the Move and EFOS keeps playing. Open it again to carry on. When the PRESET LOOPER or SONG MODE runs, \< stops that first. |
 | SHIFT + \< | Quits EFOS. The state is saved first. |
@@ -471,6 +495,7 @@ To the people whose code, fonts and ideas EFOS Terminal is built on.
 
 ### Code and fonts we use
 
+| | |
 | Robin Schmidt | Open303 (MIT): the ACID engine follows it |
 | James Fish | Omega (MIT): THUMP plays its eight kick models |
 | Chris Johnson | Airwindows (MIT): SAT (Channel9) and the library effects MAXIM DENSE TUBE SPIRAL FOLD TAPE PRESS HUGE |
@@ -481,6 +506,7 @@ To the people whose code, fonts and ideas EFOS Terminal is built on.
 
 ### Ideas we built on
 
+| | |
 | Émilie Gillet | Mutable Instruments Clouds: GRAIN and NEBULA are ports of its code (MIT), with stmlib's FFT |
 | Andrew Simper | Cytomic state-variable filter |
 | Välimäki, Parker and Abel | Parametric spring reverberation (2010): SPRING |

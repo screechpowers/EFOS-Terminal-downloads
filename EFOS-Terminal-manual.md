@@ -2,7 +2,7 @@
 
 TERMINAL \>\_
 
-Manual for Ableton Move (Schwung module), version 0.118.225 (15 December 2026)
+Manual for Ableton Move (Schwung module), version 0.118.226 (15 December 2026)
 
 ![EFOS Terminal on the Move: pads, knobs and buttons](device.png)
 
@@ -343,7 +343,7 @@ GRAIN costs more CPU than the other effects. If you place one while the CPU load
 
 | | |
 | SWING | Knob 1: every second 16th comes later, for all tracks. OFF (50 %, straight) to 75 %. |
-| EVO.AM, EVO.IN, EVO.BR | Knobs 2, 3 and 4: EVOLVE, the ALL RANDOM pad (SHIFT + the white pad) done slowly. EVO.BR is how many bars one round takes: OFF, 8, 16, 32 or 64. Every round a new ALL RANDOM is drawn as a target and the sound glides there over those bars; the next round starts from where it is. EVO.AM (0 to 100 %) is the share of the values that take part. EVO.IN (0 to 100 %) is how far it goes and how much joins in: the sound always, the effect knobs from about 25 %, the triggers from about 50 %, the pitch from about 75 % (as a chance per track that grows to certain at 100 %). Triggers, pitch and lengths jump at the start of a round, everything else glides. The effect types, the engines, the master effects and the master compressor stay. A knob you turn yourself is left alone for the rest of the round. Changing the EVO.BR or loading a preset starts a new round. |
+| EVO.AM, EVO.IN, EVO.BR, EVO.AMT | Knobs 2, 3, 4 and 8: EVOLVE, the ALL RANDOM pad (SHIFT + the white pad) done slowly. EVO.BR is how many bars one round takes: OFF, 8, 16, 32 or 64. Every round a new ALL RANDOM is drawn as a target and the sound glides there over those bars; the next round starts from where it is. EVO.AM (0 to 100 %) is the share of the values that take part. EVO.AMT (knob 8, 0 to 100 %) is the master amount: how far the sound glides in a round; at 0 (HOLD) the rounds stop moving anything and the present state stays, at 100 % it is full. EVO.AM, EVO.IN and EVO.AMT turn in steps of 5 %, and 0, 25, 50, 75 and 100 % hold for 3 clicks so they are easy to land on. EVO.IN (0 to 100 %) is how far it goes and how much joins in: the sound always, the effect knobs from about 25 %, the triggers from about 50 %, the pitch from about 75 % (as a chance per track that grows to certain at 100 %). Triggers, pitch and lengths jump at the start of a round, everything else glides. The effect types, the engines, the master effects and the master compressor stay. A knob you turn yourself is left alone for the rest of the round. Changing the EVO.BR or loading a preset starts a new round. |
 | MAIN.S, MAIN.R | Knobs 5 and 6: the MAIN key. It overrules the SCALE and ROOT of every track with RANGE above 0. MAIN.S fully left = OFF: each track plays its own SCALE and ROOT (PITCH 2). While MAIN is on, synth tracks with RANGE OFF snap to the nearest note of the key too. |
 
 ### SEND A and SEND B

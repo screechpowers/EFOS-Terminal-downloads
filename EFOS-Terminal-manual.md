@@ -2,7 +2,7 @@
 
 TERMINAL \>\_
 
-Manual for Ableton Move (Schwung module), version 0.118.221 (15 December 2026)
+Manual for Ableton Move (Schwung module), version 0.118.222 (15 December 2026)
 
 ![EFOS Terminal on the Move: pads, knobs and buttons](device.png)
 
@@ -232,9 +232,9 @@ Page 1 (ENGINE) holds the algorithm and the nature of the sound: knob 1 is ALGO 
 
 Pads: row 2 pad 1 RND.S (a new sound, the engine stays; PITCH, ATTACK, DECAY, CURVE, LEVEL, PAN, PROB and the pattern stay where you set them, as with every random or mutated sound); row 4 the sends: pads 1–4 SEND A at 5, 10, 20 or 35 %, pads 5–8 SEND B; pads 4 and 8 have their own colour and their own value: hold one and turn the jog to set it (0–100 %, the screen shows it; SHIFT = all tracks), it is kept per track and in the preset, and the pad changes colour when it is not the default 35 %; pad 1 or 5 again while lit = off. SHIFT = all tracks. Row 3 only shows pads of the engine of the track: the same order on every ALGO of a SAMPLE track: pad 1 = REC (red; LOAD, green, on ALGO FILE), pad 2 = OVERDUB (orange; not on FILE), pad 3 = PLAY (green: the whole sample once from the start, through the track, bright while it plays; again = stop; SHIFT = all SAMPLE tracks), pad 4 = the source's own pad: RND.R on RADIO (purple, a new station). Pad 8 = MONITOR (blue, as bright as MON.L): press = the monitor off at once, again = back on at the value it had (SHIFT = all SAMPLE tracks). On a WAVETABLE or WT DRUM track, row 3 pads 1 and 2 are LOAD.A and LOAD.B (green): the file list opens in the folder of that layer's table (else Wavetables), with folders and subfolders; jog = pick, PRESS JOG = open a folder or play that table in the layer, \< = up a folder (at the top it closes). The list stays open so you can try the next table; \* marks the one that plays. The pad again closes it. The pads are the same on ENGINE and ENGINE 2. Modulation is set on MOD 1–3 (see below).
 
-### SHAPE (drum engines)
+### Drum engines: RESO, FB.AUX, FB.TON on ENGINE 3
 
-FM-PERC, SNARE, HANDS, THUMP and SOPHIE have an extra page after ENGINE 2 (and after WIRES on a SNARE): SHAPE. Knob 1 FILTER (THUMP and SOPHIE: the track filter; the other drums keep FILTER on ENGINE 2 and show ---- here), 2 RESO (the resonance of the track filter, left = as before), 3 EQ.L, 4 EQ.M, 5 EQ.F (the middle frequency), 6 EQ.H, 7 SAT (the saturation of the channel strip; SHIFT + SAT = TYPE.S) and 8 MONO (left = stereo, right = the sides of GRAIN, SPRING and NEBULA collapse to the middle). EQ.L to SAT are the same values as on the CHANNEL page.
+FM-PERC, SNARE, HANDS, THUMP and SOPHIE have the same extra knobs on their ENGINE 3 page (on a SNARE after WIRES). RESO (knob 1; on THUMP knob 4, on SOPHIE it is under SHIFT + CUTOFF as before) is the resonance of the track filter, left = as before. FB.AUX sends the finished track back into itself through a soft clip, like an aux send that feeds its own input: a little thickens and warms, more overdrives, at the top it howls. It only runs by hand, never by RND or MUTATE, and only while the voice sounds. FB.TON is the tone of that loop: left dark, middle flat, right bright. THUMP also gets its FILTER on ENGINE 3 (knob 3), because it had none. The channel EQ, SAT and MONO stay on the CHANNEL page.
 
 ### Engines (MENU → ENGINE)
 
